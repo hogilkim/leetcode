@@ -11,6 +11,10 @@ Every note should briefly explain the problem and the technique used to solve it
 | # | Problem | 기억할 것 | Updated |
 |---|---------|-----------|---------|
 | 155 | [Min Stack](155.%20Min%20Stack.md) | 값 스택 + 깊이별 최솟값 스택; push/pop을 함께 수행; 중복 최솟값도 저장; pop 후 이전 최솟값 자동 복원; 각 연산 O(1) | Oct 23, 2026 |
+| 91 | [Decode Ways](91.%20Decode%20Ways.md) | 접두사 DP: 한 자리 1~9면 dp[i-1], 두 자리 10~26이면 dp[i-2]를 더함; dp[0] = 1; 선행 0은 불가 | Oct 15, 2026 |
+| 1590 | [Make Sum Divisible by P](1590.%20Make%20Sum%20Divisible%20by%20P.md) | 제거 구간의 나머지는 전체 합 % p; `(prefix - target) % p`의 최신 인덱스 조회; abs는 부호를 바꿔 잘못된 나머지를 만듦 | Oct 14, 2026 |
+| 974 | [Subarray Sums Divisible by K](974.%20Subarray%20Sums%20Divisible%20by%20K.md) | 누적합의 나머지가 같으면 사이 구간 합은 k의 배수; 나머지별 빈도 저장; `{0: 1}`로 시작하고 조회 후 등록 | Oct 14, 2026 |
+| 1235 | [Maximum Profit in Job Scheduling](1235.%20Maximum%20Profit%20in%20Job%20Scheduling.md) | 종료 시간 정렬 + DP; `[시간, 최대 총이익]`; `bisect_left(dp, [s + 1]) - 1`로 종료 시간 `<= s` 검색; 다시 풀기 | Oct 14, 2026 |
 | 704 | [Binary Search](704.%20Binary%20Search.md) | Equality is checked inside the loop, so `idx` is ruled out — shrink with `idx ± 1`, never `r = idx` | Sep 6, 2026 |
 | 78 | [Subsets](78.%20Subsets.md) | Append `subset.copy()` to `res` in the base case `i >= len(nums)` — a subset is complete only when every index has been decided | Sep 11, 2026 |
 | 15 | [3Sum](15.%203Sum.md) | 정렬 + 투 포인터: 한 원소를 고정하고 합에 따라 포인터 이동; 같은 값 건너뛰기; 다시 풀기 | Oct 9, 2026 |
