@@ -10,6 +10,7 @@ Every note should briefly explain the problem and the technique used to solve it
 
 | # | Problem | 기억할 것 | Updated |
 |---|---------|-----------|---------|
+| 213 | [House Robber II](213.%20House%20Robber%20II.md) | Run linear DP twice, excluding the first house and then the last. Handle a single house separately. Solve again. | Dec 16, 2026 |
 | 90 | [Subsets II](90.%20Subsets%20II.md) | 정렬 후 포함은 한 칸 진행, 제외는 같은 값의 남은 원소를 모두 건너뜀. 기저 조건에서 `curr.copy()` 저장 | Dec 12, 2026 |
 | 155 | [Min Stack](155.%20Min%20Stack.md) | 값 스택 + 깊이별 최솟값 스택; push/pop을 함께 수행; 중복 최솟값도 저장; pop 후 이전 최솟값 자동 복원; 각 연산 O(1) | Oct 23, 2026 |
 | 91 | [Decode Ways](91.%20Decode%20Ways.md) | 접두사 DP: 한 자리 1~9면 dp[i-1], 두 자리 10~26이면 dp[i-2]를 더함; dp[0] = 1; 선행 0은 불가 | Oct 15, 2026 |
