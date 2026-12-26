@@ -10,6 +10,7 @@ Every note should briefly explain the problem and the technique used to solve it
 
 | # | Problem | 기억할 것 | Updated |
 |---|---------|-----------|---------|
+| 322 | [Coin Change](322.%20Coin%20Change.md) | Try each coin as the last coin. Fill minimum counts in increasing amount order and use a sentinel for unreachable amounts. Solve again. | Dec 25, 2026 |
 | 33 | [Search in Rotated Sorted Array](33.%20Search%20in%20Rotated%20Sorted%20Array.md) | Find the sorted half, check whether its value range contains the target, and discard `mid` after a mismatch. Solve again. | Dec 19, 2026 |
 | 213 | [House Robber II](213.%20House%20Robber%20II.md) | Run linear DP twice, excluding the first house and then the last. Handle a single house separately. Solve again. | Dec 16, 2026 |
 | 90 | [Subsets II](90.%20Subsets%20II.md) | 정렬 후 포함은 한 칸 진행, 제외는 같은 값의 남은 원소를 모두 건너뜀. 기저 조건에서 `curr.copy()` 저장 | Dec 12, 2026 |
