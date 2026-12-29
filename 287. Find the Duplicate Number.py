@@ -1,3 +1,19 @@
+# Dec 29, 2026 287-2
+class Solution:
+    def findDuplicate(self, nums: list[int]) -> int:
+        for num in nums:
+            curr = abs(num)
+            if nums[curr] < 0:
+                dup = curr
+                break
+            nums[curr] = -nums[curr]
+
+        for i in range(len(nums)):
+            nums[i] = abs(nums[i])
+
+        return dup
+
+
 class Solution:
     def findDuplicate(self, nums: List[int]) -> int:
         # solve again. Probably cannot solve if not seen this before.
