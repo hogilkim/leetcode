@@ -10,6 +10,7 @@ Every note should briefly explain the problem and the technique used to solve it
 
 | # | Problem | 기억할 것 | Updated |
 |---|---------|-----------|---------|
+| 152 | [Maximum Product Subarray](152.%20Maximum%20Product%20Subarray.md) | Track both product extremes. Zero sets both to zero, and the standalone `num` lets a new subarray start. Solve again. | Dec 31, 2026 |
 | 518 | [Coin Change II](518.%20Coin%20Change%20II.md) | Loop over coins first to count combinations. Walk amounts forward to reuse each coin. Memoizing `(i, curr_num)` avoids repeated recursion. | Dec 28, 2026 |
 | 322 | [Coin Change](322.%20Coin%20Change.md) | Try each coin as the last coin. Fill minimum counts in increasing amount order and use a sentinel for unreachable amounts. Solve again. | Dec 25, 2026 |
 | 33 | [Search in Rotated Sorted Array](33.%20Search%20in%20Rotated%20Sorted%20Array.md) | Find the sorted half, check whether its value range contains the target, and discard `mid` after a mismatch. Solve again. | Dec 19, 2026 |
